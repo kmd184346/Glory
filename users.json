@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "3e2998378ae347d6820272e62bca3ba52e557a4bc793325ee28f0cdc4c4c8b67",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796830055.946644
+  },
+  "kawsar": {
+    "password": "9686b1e666b036a95842516c251ff51ab9d5221f7296c7a925db64e95d61a73d",
+    "credits": 996,
+    "created": 1796830107.5773628,
+    "guilds": [
+      {
+        "guild_id": "3084705111",
+        "clan_id": "3084705111",
+        "count": 4,
+        "region": "BD",
+        "at": 1796830153.1281824
+      }
+    ],
+    "is_admin": false
+  }
+}
